@@ -1,0 +1,8 @@
+name: p
+on: workflow_dispatch
+jobs:
+  m:
+    runs-on: macos-26
+    timeout-minutes: 10
+    steps:
+      - run: sw_vers && for i in $(seq 1 6); do echo "tick $i"; sleep 10; done && echo DONE
